@@ -2,7 +2,7 @@
 
 These subscription files and their URLs are public. The collector source code is private.
 
-Updated: 2026-12-22T16:20:30+00:00. Working nodes: 4526.
+Updated: 2026-12-22T21:55:10+00:00. Working nodes: 4133.
 
 | Format | CDN | Alternate CDN | GitHub Pages |
 | --- | --- | --- | --- |
